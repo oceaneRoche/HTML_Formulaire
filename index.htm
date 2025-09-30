@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<title>Mon premier formulaire</title>
+		<meta charset="utf-8">
+		<link href="style.css" rel="stylesheet">
+	</head>
+	<body>
+        <header>
+            <h1> Mon Formulaire :</h1>
+            <nav>
+                <ul class="container">
+                    <li>Element 1</li>
+                    <li>Element 2</li>
+                </ul>
+            </nav>
+        </header> <!-- Header -->
+		<form action="mailto:bob@bob.fr" method="post" enctype="multipart/form-data">
+			<div>
+				<label for="nom">Nom : 
+					<input type="text" name="nom" id="nom">
+				</label>
+				<label>Prenom : 
+					<input type="text" name="prenom">
+				</label>
+			</div> <!-- Colonne 01 -->
+			<div>
+				<label>Date de naissance : 
+					<input type="date" name="naissance">
+				</label>
+				<label>Email : 
+					<input type="mail" name="email">
+				</label>
+			</div> <!-- Colonne 02 -->
+			<p>Votre activite ?</p>
+			<div>
+				<label>Sport : 
+					<input type="checkbox" name="activite[]" value="sport">
+				</label>
+				<label>Lecture : 
+					<input type="checkbox" name="activite[]" value="lecture">
+				</label>
+			</div> <!-- Colonne 01 -->
+			<div>
+				<label>Musique : 
+					<input type="checkbox" name="activite[]" value="musique">
+				</label>
+				<label>Motus : 
+					<input type="checkbox" name="activite[]" value="motus">
+				</label>
+			</div> <!-- Colonne 02 -->
+			<p>Votre message :</p>
+			<textarea name="message"></textarea>			
+			<input type="submit" value="Enregistrer" name="validation">
+		</form> <!-- Formulaire -->
+        <footer>
+            <div id="div1">
+                <h3>Coordonnees :</h3>
+                <p> Voici le numero et le mail de contact : <br><br>
+                    Tel : 06.12.34.56.78<br>
+                    Mail : bob@gmail.com</p>
+            </div> <!-- Colonne 01 -->
+            <div id="div2">
+                <h3>Plan :</h3>
+                <ul>
+                    <li>element 1</li>
+                    <li>element 2</li>
+                    <li>element 3</li>
+                    <li>element 4</li>
+                </ul>
+            </div> <!-- Colonne 02 -->
+            <div id="div3">
+                <h3>Inscription :</h3>
+                <label>Email : 
+					<input type="mail" name="email">
+				</label>
+                <label for="nom">Nom : 
+					<input type="text" name="nom" id="nom">
+				</label>
+                <input type="submit" value="Inscrire" name="validation">
+            </div> <!-- Colonne 03 -->
+            <div id="footer-mentions"> 
+                <p><br> <br>Politique de confidentialite | Mentions legales | Contact</p>
+                <p>&copy; 2025 Mon Site Web - Tous droits reserves.</p>
+            </div>
+        </footer> <!-- Footer -->
+	</body>
+</html>
